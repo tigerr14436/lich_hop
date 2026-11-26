@@ -1,0 +1,1 @@
+Bước 6 không thay đổi gì ở frontend.
