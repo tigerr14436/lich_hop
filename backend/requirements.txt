@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 fastapi>=0.115,<1.0
 uvicorn[standard]>=0.30
 sqlalchemy>=2.0,<2.1
@@ -14,3 +15,15 @@ apscheduler>=3.10,<4
 fastapi-mail>=1.4
 openpyxl>=3.1
 tzdata>=2024.1
+=======
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+sqlalchemy>=2.0,<3
+psycopg[binary]>=3.2,<4
+pydantic[email]>=2.8,<3
+pydantic-settings>=2.4,<3
+pwdlib[argon2]>=0.2,<1
+PyJWT>=2.9,<3
+python-dotenv>=1,<2
+psycopg[binary]
+>>>>>>> e7df82a4521e4a282f01ab29bfacdd33cdc87f80

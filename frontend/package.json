@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "name": "school-meeting-frontend",
   "private": true,
@@ -28,3 +29,6 @@
     "vitest": "^2.0.5"
   }
 }
+=======
+{"name":"lich-cong-tac-react","version":"0.2.0","type":"module","private":true,"scripts":{"dev":"vite --host 127.0.0.1","build":"vite build","preview":"vite preview"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0","react-router-dom":"^7.0.0","lucide-react":"^0.468.0"},"devDependencies":{"vite":"^6.3.0"}}
+>>>>>>> e7df82a4521e4a282f01ab29bfacdd33cdc87f80

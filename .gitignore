@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 *.pyc
 .venv/
@@ -9,3 +10,10 @@ dist/
 *.egg-info/
 pgdata/
 .DS_Store
+=======
+.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+>>>>>>> e7df82a4521e4a282f01ab29bfacdd33cdc87f80
